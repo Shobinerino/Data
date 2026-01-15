@@ -473,9 +473,9 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 230194280}
   - {fileID: 880417513}
   - {fileID: 583201168}
-  - {fileID: 230194280}
   m_Father: {fileID: 1960852280}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
@@ -942,6 +942,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d110623a642692246a42fbc2d8d89884, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainManager
+  highScoreText: {fileID: 0}
   BrickPrefab: {fileID: 0}
   LineCount: 6
   Ball: {fileID: 0}
