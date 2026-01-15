@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 230194283}
   - component: {fileID: 230194282}
   - component: {fileID: 230194281}
+  - component: {fileID: 230194284}
   m_Layer: 5
   m_Name: InputField (TMP)
   m_TagString: Untagged
@@ -297,6 +298,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 230194279}
   m_CullTransparentMesh: 1
+--- !u!114 &230194284
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 230194279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b62c575e9ca6faa4ea897139746e235c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NameManager
+  nameInputField: {fileID: 0}
 --- !u!1 &583201167
 GameObject:
   m_ObjectHideFlags: 0
@@ -1657,9 +1671,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1960852276}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b5fdfdf1c56785947bd9d5830598e09e, type: 3}
+  m_Script: {fileID: 11500000, guid: dfdd47cbd30b6d74a9a592ed711c0d0b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuUIHandler
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
