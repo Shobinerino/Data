@@ -1,26 +1,31 @@
 using UnityEngine;
 using UnityEngine.UI; // Required for UI elements
+using TMPro;
+using System.Runtime.CompilerServices;
+using UnityEditor.AdaptivePerformance.Editor;
 
 public class NameManager : MonoBehaviour
 {
-    public InputField nameInputField; // Link this in the Unity Editor
+    [Header("The value we got from the input field")]
+    [SerializeField] private string inputText;
 
-    public void SavePlayerName()
+    [Header("Showing the reaction to the player")]
+    [SerializeField] private GameObject reactionGroup;
+    [SerializeField] private TMP_Text reacionTextBox;
+
+    public void GrabFromInputField(string input)
     {
-        // Get the name from the input field
-        string playerName = nameInputField.text;
-
-        // Store the name (e.g., using PlayerPrefs to save across sessions)
-        PlayerPrefs.SetString("PlayerName", playerName);
-        PlayerPrefs.Save(); // Ensure the data is saved to disk
-
-        Debug.Log("Player name saved as: " + playerName);
+        inputText = input;
+        PlayerPrefs.SetString("PlayerName", inputText);
+        PlayerPrefs.Save();
+        DisplayReactionToInput();
     }
 
-    // Example method to load the name later
-    public void LoadPlayerName()
+    private void DisplayReactionToInput()
     {
-        string playerName = PlayerPrefs.GetString("PlayerName", "DefaultName");
-        Debug.Log("Loaded player name is: " + playerName);
+        reacionTextBox.text = "Welcome to the game, " + inputText + "!";
+        reactionGroup.SetActive(true);
+
     }
+
 }
